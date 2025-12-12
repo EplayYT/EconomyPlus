@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="EconomyPlus:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/EconomyPlus_jar</output-path>
+    <root id="archive" name="EconomyPlus.jar">
+      <element id="module-output" name="EconomyPlus" />
+      <element id="module-output" name="resources" />
+      <element id="extracted-dir" path="$USER_HOME$/Downloads/spigot-1.16.5 (1).jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
